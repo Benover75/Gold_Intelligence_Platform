@@ -1,0 +1,44 @@
+# dependencies
+node_modules/
+dist/
+dist-ssr
+*.local
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+**/*.log
+
+# editor folders and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv
+venv/
+ENV/
+env/
+.env
+
+# data and plots (optional - usually better to not push heavy data)
+# but for this project the history might be needed. 
+# We'll include the data but maybe exclude user generated stuff.
+backend/data/gold_with_predictions.csv
+backend/plots/*.png
+backend/plots/*.jpg
+
+# OS
+Thumbs.db
+db.lock
+desktop.ini
